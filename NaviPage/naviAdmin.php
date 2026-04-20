@@ -1,5 +1,4 @@
 <?php
-session_start();
 
 if (!isset($_SESSION['rooli']) || $_SESSION['rooli'] !== 'admin') {
     header("Location: ../LoginPage/login.php");
