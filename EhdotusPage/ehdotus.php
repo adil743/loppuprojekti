@@ -3,6 +3,13 @@
 
     $role = $_SESSION['rooli'] ?? 'guest';
 
+    // Admin ei saa ehdottaa drinkkiä, vaan lisää drinkin suoraan lisäyssivulla
+    if ($role === 'admin') {
+        header('Location: ../ReseptLisPage/lisays.php');
+        exit;
+    }
+
+
     switch ($role) {
         case 'admin':
             include __DIR__ . '/../NaviPage/naviAdmin.php';

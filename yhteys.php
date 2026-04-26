@@ -4,7 +4,7 @@ $kayttaja   = "root";
 $salasana   = "";
 $tietokanta = "drinkitAdil";
 
-$yhteys = new mysqli($palvelin, $kayttaja, $salasana, $tietokanta);
+$yhteys = new mysqli($palvelin, $kayttaja, $salasana, $tietokanta, 3307);
 
 if ($yhteys->connect_error) {
     die("Yhteys epäonnistui: " . $yhteys->connect_error);
