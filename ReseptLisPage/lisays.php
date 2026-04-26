@@ -86,7 +86,7 @@ if (!isset($_SESSION['rooli']) || $_SESSION['rooli'] !== 'admin') {
 
             // Lisätään drinkki tietokantaan
             $addsql = "INSERT INTO drinkki (nimi, juomalaji_id, ohje, hyvaksytty) 
-                       VALUES ('$nimi', '$juomalaji', '$ohje', 0)";
+                       VALUES ('$nimi', '$juomalaji', '$ohje', 1)";
 
             if ($yhteys->query($addsql)) {
 

@@ -1,0 +1,108 @@
+
+
+body {
+    margin: 0;
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+.juomalaji-page {
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 16px;
+}
+
+.juomalaji-card {
+    width: 100%;
+    max-width: 520px;
+    background: #ffffff;
+    border: 2px solid #cfcfcf;
+    border-radius: 14px;
+    padding: 34px 32px 30px;
+    box-sizing: border-box;
+}
+
+.juomalaji-card h1 {
+    margin: 0 0 22px;
+    text-align: center;
+    font-size: 42px;
+    font-weight: 800;
+    color: #000000;
+}
+
+.juomalaji-card hr {
+    border: none;
+    border-top: 2px solid #333333;
+    margin: 0 0 34px;
+}
+
+.juomalaji-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.juomalaji-form label {
+    margin-bottom: 8px;
+    font-size: 22px;
+    font-weight: 800;
+    color: #000000;
+}
+
+.juomalaji-form input,
+.juomalaji-form textarea {
+    width: 100%;
+    margin-bottom: 18px;
+    padding: 12px 14px;
+    border: 2px solid #bfbfbf;
+    border-radius: 8px;
+    font-size: 20px;
+    box-sizing: border-box;
+    outline: none;
+    background: #ffffff;
+}
+
+.juomalaji-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.juomalaji-form input:focus,
+.juomalaji-form textarea:focus {
+    border-color: #777777;
+}
+
+.juomalaji-form button {
+    margin-top: 4px;
+    padding: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #df2f32;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.juomalaji-form button:hover {
+    background: #c9272a;
+}
+
+.viesti {
+    margin: 0 0 20px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.virhe {
+    background: #ffe0e0;
+    color: #a40000;
+}
+
+.onnistui {
+    background: #e2f7e2;
+    color: #146b14;
+}

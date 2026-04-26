@@ -19,6 +19,7 @@ if (!isset($_SESSION['rooli']) || $_SESSION['rooli'] !== 'admin') {
 <nav class="navi">
     <a href="../HakuPage/haku.php">Haku</a>
      <a href="../LisaysPage/ainesLis.php">Aines lisäys</a>
+     <a href="../JuomalajiPage/JuomalajiPage.php">Juomalaji lisäys</a>
      <a href="../PoistaKayttajaPage/poistakayttaja.php">Poista käyttäjä</a>
      <a href="../PoistoPage/poisto.php">Poista</a>
      <a href="../ReseptLisPage/lisays.php">Reseptin lisays</a>
